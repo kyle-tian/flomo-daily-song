@@ -1,0 +1,24 @@
+# 个人秘密
+secrets/
+*.token
+*.key
+.env
+.env.*
+!.env.example
+
+# 缓存与日志
+cache/
+__pycache__/
+*.py[cod]
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 个人测试数据
+test-data/
+.test-cache/
