@@ -1,4 +1,4 @@
-# flomo-daily-signature
+# flomo-daily-song
 
 > 把每一天的 flomo 碎片，沉淀成一张可回顾的「日签卡片」——LLM 写一段总结、配一句名人名言、推一首 QQ 音乐能播放的歌。
 
